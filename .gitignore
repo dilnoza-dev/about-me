@@ -1,0 +1,3 @@
+# API keys (kling-ai-generate-video skill)
+.env
+*.env
